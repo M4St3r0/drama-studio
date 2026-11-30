@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://flamecode.app"><img src="https://raw.githubusercontent.com/M4St3r0/drama-studio/main/assets/logo.png" width="84" alt="Drama Studio logo"></a>
+<a href="https://dramastudio.flamecode.app"><img src="https://raw.githubusercontent.com/M4St3r0/drama-studio/main/assets/logo.png" width="84" alt="Drama Studio logo"></a>
 
 # Drama Studio
 
@@ -12,8 +12,8 @@ On your PC, with your own AI keys.
 
 <br>
 
-<a href="#-plans"><img src="https://img.shields.io/badge/Available%20soon-Windows%2010%20and%2011-F4641A?style=for-the-badge&labelColor=D42A22" alt="Available soon for Windows 10 and 11"></a>
-<a href="https://flamecode.app"><img src="https://img.shields.io/badge/flamecode.app-2B2724?style=for-the-badge" alt="Website: flamecode.app"></a>
+<a href="https://dramastudio.flamecode.app/download/"><img src="https://img.shields.io/badge/Download-Windows%2010%20and%2011-F4641A?style=for-the-badge&labelColor=D42A22" alt="Download for Windows 10 and 11"></a>
+<a href="https://dramastudio.flamecode.app"><img src="https://img.shields.io/badge/dramastudio.flamecode.app-2B2724?style=for-the-badge" alt="Website: dramastudio.flamecode.app"></a>
 
 <sub>Windows 10 and 11 (64-bit) &nbsp;·&nbsp; 7-day free trial, no card &nbsp;·&nbsp; Your own AI keys &nbsp;·&nbsp; English&nbsp;·&nbsp;中&#8288;文&nbsp;·&nbsp;ខ្មែរ</sub>
 
@@ -29,9 +29,8 @@ On your PC, with your own AI keys.
 <br>
 
 > [!NOTE]
-> **Drama Studio is in development and not available to download yet.** The pictures on this page come from the
-> current build and show made-up sample projects. To hear when it's out, watch this repository's releases
-> (**Watch › Custom › Releases**) or visit [flamecode.app](https://flamecode.app).
+> **Drama Studio 1.0 is out.** [Download it](https://dramastudio.flamecode.app/download/) for Windows 10 and 11, and start with a 7-day free
+> trial on your PC, with every feature and no card. The pictures on this page show made-up sample projects.
 
 <br>
 
@@ -54,7 +53,7 @@ On your PC, with your own AI keys.
 
 <br>
 
-## 🧭 A tour of the current build
+## 🧭 A tour
 
 ### Projects
 
@@ -147,7 +146,7 @@ Drama Studio is sold as an app, by licence key. The AI work is done by the servi
 
 ## 💎 Plans
 
-**Not on sale yet.** These are the planned prices:
+Buy on [the website](https://dramastudio.flamecode.app/#pricing) or in the app. Dodo Payments sells the plans for FlameCode, as merchant of record.
 
 | | **Free trial** | **Monthly** | **Yearly** | **Lifetime** |
 |:--|:-:|:-:|:-:|:-:|
@@ -179,9 +178,9 @@ Drama Studio is sold as an app, by licence key. The AI work is done by the servi
 ## ❓ FAQ
 
 <details>
-<summary><b>When can I download it?</b></summary>
+<summary><b>Where do I download it?</b></summary>
 <br>
-When it's ready. Drama Studio launches once English, Chinese and Khmer all pass their quality checks. Watch this repository's releases (<b>Watch › Custom › Releases</b>) to hear when it's out.
+From the <a href="https://dramastudio.flamecode.app/download/">Download page</a>: one installer for Windows 10 and 11, 64-bit. The 7-day free trial starts the first time you open it, with no card.
 </details>
 
 <details>
@@ -225,15 +224,15 @@ No. Drama Studio is a Windows app, for Windows 10 (version 2004 or newer) and Wi
 ## 💬 Contact
 
 - **Email:** [hello@flamecode.app](mailto:hello@flamecode.app)
-- **Website:** [flamecode.app](https://flamecode.app)
+- **Website:** [dramastudio.flamecode.app](https://dramastudio.flamecode.app)
 
 <br>
 
 <div align="center">
 
-<a href="https://flamecode.app"><img src="https://img.shields.io/badge/Available%20soon-Windows%2010%20and%2011-F4641A?style=for-the-badge&labelColor=D42A22" alt="Available soon for Windows 10 and 11"></a>
+<a href="https://dramastudio.flamecode.app/download/"><img src="https://img.shields.io/badge/Download-Windows%2010%20and%2011-F4641A?style=for-the-badge&labelColor=D42A22" alt="Download for Windows 10 and 11"></a>
 
-<a href="https://flamecode.app">Website</a> &nbsp;·&nbsp; <a href="https://flamecode.app/terms/">Terms</a> &nbsp;·&nbsp; <a href="https://flamecode.app/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="mailto:hello@flamecode.app">hello@flamecode.app</a>
+<a href="https://dramastudio.flamecode.app">Website</a> &nbsp;·&nbsp; <a href="https://dramastudio.flamecode.app/terms/">Terms</a> &nbsp;·&nbsp; <a href="https://dramastudio.flamecode.app/privacy/">Privacy</a> &nbsp;·&nbsp; <a href="mailto:hello@flamecode.app">hello@flamecode.app</a>
 
 <sub>Drama Studio is made by FlameCode. It is not affiliated with Google, ElevenLabs, OpenAI, Microsoft, MiniMax or any other AI service it connects to.</sub>
 
